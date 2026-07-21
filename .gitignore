@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.obj
+*.ply
+.DS_Store
+mock_images/
+output_tree.obj
+test_output_tree.obj
+reconstructed_points.ply
